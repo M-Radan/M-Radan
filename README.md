@@ -1,14 +1,14 @@
-## Hi 👋 I'm a Master's student in Electrical Engineering & Computing
+## Hi 👋 I'm a Master's student in Computer Science
 
-🎓 I'm currently a 1st year Master's student at the Faculty of Electrical Engineering, Mechanical Engineering and Naval Architecture (FESB), University of Split.
+🎓 I'm currently a 1st year Master's student in Computer Science at FESB, University of Split.
 
-💻 I'm interested in software development and gaining practical experience through real-world projects, especially in dynamic and team-oriented environments. I also have experience with 3D modeling and digital graphics.
+💻 I'm passionate about software development and gaining practical experience through real-world projects. I also have experience with 3D modeling and digital graphics.
 
 ---
 
 ### 🛠️ Technologies & Tools
 
-- Programming languages: C++, Java  
+- Programming: C++, Java  
 - Frontend: React, Next.js  
 - Mobile development: Android Studio  
 - Databases: MySQL  
@@ -17,13 +17,13 @@
 
 ---
 
-### 🌱 Currently working on
-- Improving my skills in modern web technologies (React & Next.js)
-- Applying object-oriented programming concepts in practice
-- Learning how to build and maintain real-world applications
+### 🌱 Currently learning
+- Modern web technologies (React & Next.js)  
+- Object-oriented programming in practice  
+- Building and maintaining real-world applications  
 
 ---
 
-### 📫 How to reach me
+### 📫 Contact Me
 - Email: radan9343@gmail.com  
 - LinkedIn: 
